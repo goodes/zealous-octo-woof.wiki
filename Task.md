@@ -8,6 +8,6 @@ The goal is to build a small application (in any programming language) that
     * any comments
     * the time that the ticket was created
     * the status of the ticket (open/closed)
-3. A second application that generates a HTML file that displays the information stored locally as JSON data. The when displaying times, they should be displayed BOTH in local time (i.e the timezone of the local machine) and also UTC time.
+3. A second application that generates a HTML file that displays the information from the JSON data. Then, when displaying times, they should be displayed BOTH in local time (i.e the timezone of the local machine) and also UTC time.
 
 You can either email your solution or create a github repository with the solution
